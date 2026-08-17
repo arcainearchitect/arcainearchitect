@@ -32,8 +32,9 @@ Currently open to remote and local fullstack / frontend-leaning roles.
 | Strong | Working | Learning |
 |---|---|---|
 | Angular / TypeScript / RxJS | Rust (Actix/Axum) | Kubernetes |
-| Python / Django | Terraform | — |
-| AWS (IAM, S3) | — | — |
+| Python / Django | Terraform | ML |
+| AWS (IAM, S3) | Docker | — |
+| PostgreSQL | - | - |
 
 ---
 
